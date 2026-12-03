@@ -385,5 +385,17 @@ window.__ROST = {
  "Äpplet ligger i korgen.": "4aa3f3e95c",
  "Äpplet ligger i korgen. Vilken ordklass är äpplet?": "8a6f66284c",
  "äter": "78828ac21a",
- "öppnar": "659ea911d7"
+ "öppnar": "659ea911d7",
+ "Inte riktigt. Prova igen.": "87e4fb03b5",
+ "Prova knappen som lyser.": "2e436b0655",
+ "Alla nivåer klara. Bra jobbat!": "cb6a595aeb",
+ "Rundan är klar. 0 av 8 stjärnor.": "4f7add4066",
+ "Rundan är klar. 1 av 8 stjärnor.": "e595c252f7",
+ "Rundan är klar. 2 av 8 stjärnor.": "aba9e1c757",
+ "Rundan är klar. 3 av 8 stjärnor.": "ed62de8728",
+ "Rundan är klar. 4 av 8 stjärnor.": "edf9224154",
+ "Rundan är klar. 5 av 8 stjärnor.": "e6bdd18cc2",
+ "Rundan är klar. 6 av 8 stjärnor.": "1065aa587e",
+ "Rundan är klar. 7 av 8 stjärnor.": "c116844ef7",
+ "Rundan är klar. 8 av 8 stjärnor.": "2528b05319"
 };
